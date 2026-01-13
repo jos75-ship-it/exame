@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Exame de Consciência</title>
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --ink: rgba(240, 236, 228, 0.92);
+      --muted: rgba(240, 236, 228, 0.65);
+      --gold: rgba(200, 174, 120, 0.92);
+      --line: rgba(240, 236, 228, 0.16);
+      --line-strong: rgba(240, 236, 228, 0.22);
+      --panel: rgba(0,0,0,0.12);
+    }
+
+    html, body{
+      height: 100%;
+      margin: 0;
+      background: transparent;
+    }
+
+    body{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 16px;
+      color: var(--ink);
+      font-family: "EB Garamond", ui-serif, Georgia, serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .card{
+      width: min(980px, 100%);
+      background: transparent;
+      border: 1px solid var(--line-strong);
+      border-radius: 18px;
+      box-shadow: none;
+      overflow: hidden;
+      backdrop-filter: blur(6px);
+    }
+
+    .header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .cross{
+      color: var(--gold);
+      font-size: 18px;
+      transform: translateY(-1px);
+      user-select:none;
+    }
+
+    h1{
+      margin:0;
+      font-family: "Cinzel", ui-serif, serif;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      font-size: 20px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .pill{
+      display:flex;
+      align-items:center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 14px;
+      border: 1px solid var(--line);
+      padding: 8px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .body{
+      padding: 18px;
+    }
+
+    .section-title{
+      font-family: "Cinzel", ui-serif, serif;
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin: 6px 0 10px;
+      font-size: 18px;
+    }
+
+    .panel{
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px 14px 12px;
+      background: var(--panel);
+    }
+
+    .lead{
+      margin: 0 0 10px;
+      color: rgba(240,236,228,0.86);
+      font-size: 17px;
+      line-height: 1.35;
+    }
+
+    .steps{
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .steps li{
+      margin: 10px 0;
+      line-height: 1.35;
+      font-size: 17px;
+    }
+
+    .steps b{
+      color: rgba(240,236,228,0.95);
+      font-weight: 600;
+    }
+
+    .divider{
+      margin: 14px 0 12px;
+      height: 1px;
+      background: var(--line);
+      border: 0;
+    }
+
+    .prayer-title{
+      font-family: "Cinzel", ui-serif, serif;
+      letter-spacing: 0.04em;
+      font-weight: 700;
+      font-size: 16px;
+      color: rgba(240,236,228,0.88);
+      margin: 0 0 8px;
+      display:flex;
+      align-items:center;
+      gap: 10px;
+    }
+
+    .prayer-title .ico{
+      color: var(--gold);
+      user-select:none;
+    }
+
+    .quote{
+      margin: 0;
+      padding: 10px 0 6px 12px;
+      border-left: 2px solid var(--gold);
+      background: transparent;
+      color: rgba(240,236,228,0.92);
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .muted{
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.35;
+      margin-top: 10px;
+    }
+
+    .footer{
+      display:flex;
+      justify-content:space-between;
+      gap: 12px;
+      padding: 12px 18px 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+
+    .footer em{
+      font-style: italic;
+      color: rgba(240,236,228,0.55);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card" role="article" aria-label="Exame de Consciência Noturno">
+    <header class="header">
+      <div class="brand">
+        <div class="cross">✝</div>
+        <h1>Exame de Consciência</h1>
+      </div>
+      <div class="pill" id="datePill">Noite</div>
+    </header>
+
+    <section class="body">
+      <div class="section-title">Noturno</div>
+
+      <div class="panel">
+        <p class="lead">
+          Faça-o com simplicidade: <b>presença de Deus</b>, <b>verdade</b>, e um propósito claro para amanhã.
+        </p>
+
+        <ol class="steps">
+          <li><b>Coloque-se diante de Deus.</b> Um instante de silêncio. Peça luz para ver o dia como Ele vê.</li>
+          <li><b>Agradeça.</b> Quais foram as graças, auxílios e bens recebidos hoje?</li>
+          <li><b>Revise o dia.</b> Onde fui fiel? Onde me distraí, cedi, omiti o bem ou busquei a vaidade?</li>
+          <li><b>Peça perdão.</b> Nomeie 1–3 faltas concretas (sem desculpas). Humildade e confiança.</li>
+          <li><b>Propósito.</b> Um ponto prático para amanhã (pequeno, possível, específico).</li>
+        </ol>
+
+        <hr class="divider" />
+
+        <div class="prayer-title"><span class="ico">✶</span> Ato de Contrição</div>
+        <p class="quote">
+          Meu Deus, eu me arrependo de todo o coração de Vos ter ofendido, porque sois infinitamente bom e amável.
+          Proponho firmemente, com o auxílio da Vossa graça, não mais Vos ofender e evitar as ocasiões de pecado. Amém.
+        </p>
+
+        <p class="muted">
+          Dica: se a consciência acusar matéria grave, <b>marque a confissão</b> e evite comunhão até a absolvição.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Prática diária • 2–4 minutos</div>
+      <div><em>Atualiza automaticamente (data).</em></div>
+    </footer>
+  </main>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
